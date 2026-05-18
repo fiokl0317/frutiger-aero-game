@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aero Gomoku</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-panel">
+      <div class="brand-block">
+        <p class="eyebrow">Frutiger Aero Board Game</p>
+        <h1 data-text="Aero Gomoku">Aero Gomoku</h1>
+        <p class="tagline">The future we were promised.</p>
+      </div>
+
+      <div class="status-strip" aria-label="Game status">
+        <div class="glass-stat">
+          <span>Mode</span>
+          <strong id="modeLabel">Human vs AI</strong>
+        </div>
+        <div class="glass-stat">
+          <span>Turn</span>
+          <strong id="turnLabel">Black</strong>
+        </div>
+        <div class="glass-stat">
+          <span>Timer</span>
+          <strong id="timerLabel">00:00</strong>
+        </div>
+        <button id="muteButton" class="glass-button small-button" type="button" aria-pressed="false">Mute</button>
+      </div>
+    </section>
+
+    <section class="game-area" aria-label="Aero Gomoku game area">
+      <div class="leaf-canopy" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="sun-glow" aria-hidden="true"></div>
+      <div class="lens-line line-one" aria-hidden="true"></div>
+      <div class="lens-line line-two" aria-hidden="true"></div>
+      <div class="cloud cloud-one" aria-hidden="true"></div>
+      <div class="cloud cloud-two" aria-hidden="true"></div>
+      <div class="ambient-bubble bubble-one" aria-hidden="true"></div>
+      <div class="ambient-bubble bubble-two" aria-hidden="true"></div>
+      <div class="ambient-bubble bubble-three" aria-hidden="true"></div>
+      <div class="ambient-bubble bubble-four" aria-hidden="true"></div>
+      <div class="water-surface" aria-hidden="true"></div>
+      <div class="sea-plant plant-left" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="sea-plant plant-right" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <aside class="control-card">
+        <p class="panel-kicker">Crystal logic interface</p>
+        <h2>Fresh strategy, glossy sky.</h2>
+        <p>
+          Place five stones in a row. Choose a calm duel with another player,
+          or challenge the aqua AI.
+        </p>
+
+        <div class="vibe-lines" aria-label="Game atmosphere notes">
+          <span>Soft water. Sharp mind.</span>
+          <span>Every move leaves a ripple.</span>
+          <span>Clean lines for a bright tomorrow.</span>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Choose game mode">
+          <button id="aiModeButton" class="mode-button active" type="button">Human vs AI</button>
+          <button id="pvpModeButton" class="mode-button" type="button">Player vs Player</button>
+        </div>
+
+        <button id="newGameButton" class="glass-button" type="button">New Game</button>
+        <p id="message" class="message">Black moves first.</p>
+      </aside>
+
+      <section class="board-card" aria-label="Gomoku board">
+        <div class="board-label">
+          <span>15 x 15 aqua grid</span>
+          <strong>Five in a row</strong>
+        </div>
+        <canvas id="boardCanvas" width="720" height="720"></canvas>
+      </section>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
